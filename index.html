@@ -44,7 +44,7 @@ nav a {
 
 .hero {
     height: 80vh;
-    background: linear-gradient(135deg,#0d1b2a,#1b263b);
+    background: linear-gradient(rgba(13,27,42,0.6), rgba(27,38,59,0.6)), url('https://images.unsplash.com/photo-1549921296-3b9f0056dce7?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -54,6 +54,11 @@ nav a {
 
 .hero h1 {
     font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
 }
 
 .container {
@@ -62,16 +67,30 @@ nav a {
     margin: auto;
 }
 
+.fleet-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
 .fleet-box {
     background: white;
-    padding: 40px;
+    padding: 20px;
     border-radius: 15px;
     box-shadow: 0 8px 25px rgba(0,0,0,0.1);
     text-align: center;
+    width: 250px;
+}
+
+.fleet-box img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
 }
 
 .fleet-box h3 {
-    margin: 15px 0;
+    margin: 10px 0;
     font-size: 22px;
 }
 
@@ -144,9 +163,15 @@ footer {
 
 <section id="fleet" class="container">
     <h2>Our Vehicles</h2><br>
-    <div class="fleet-box">
-        <h3>🚗 Honda Amaze (Prime)</h3>
-        <h3>🚗 Swift Dzire</h3>
+    <div class="fleet-container">
+        <div class="fleet-box">
+            <img src="https://images.unsplash.com/photo-1612435619340-4f0d7d45fa86?auto=format&fit=crop&w=800&q=80" alt="Honda Amaze">
+            <h3>Honda Amaze (Prime)</h3>
+        </div>
+        <div class="fleet-box">
+            <img src="https://images.unsplash.com/photo-1612435619338-7d2f5ef90b57?auto=format&fit=crop&w=800&q=80" alt="Swift Dzire">
+            <h3>Swift Dzire</h3>
+        </div>
     </div>
 </section>
 
