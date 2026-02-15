@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purva Tour and Travels | Nagpur</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f9fa;
+    color: #333;
+}
+
+header {
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+}
+
+header h2 {
+    color: #0d1b2a;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #0d1b2a;
+    font-weight: 500;
+}
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(135deg,#0d1b2a,#1b263b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.container {
+    padding: 70px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.fleet-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.fleet-box h3 {
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #0d1b2a;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #fca311;
+    color: black;
+}
+
+footer {
+    background: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Purva Tour and Travels</h2>
+    <nav>
+        <a href="#fleet">Fleet</a>
+        <a href="#booking">Book</a>
+        <a href="#support">Support</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Safe & Reliable Travel Service</h1>
+        <p>Nagpur • Outstation • Airport Transfers</p>
+    </div>
+</section>
+
+<section id="fleet" class="container">
+    <h2>Our Vehicles</h2><br>
+    <div class="fleet-box">
+        <h3>🚗 Honda Amaze (Prime)</h3>
+        <h3>🚗 Swift Dzire</h3>
+    </div>
+</section>
+
+<section id="booking" class="container">
+    <h2>Book Your Ride</h2><br>
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="tel" id="phone" placeholder="Mobile Number" required>
+
+        <select id="car" required>
+            <option value="">Select Vehicle</option>
+            <option value="Honda Amaze (Prime)">Honda Amaze (Prime)</option>
+            <option value="Swift Dzire">Swift Dzire</option>
+        </select>
+
+        <input type="text" id="pickup" placeholder="Pickup Point" required>
+        <input type="text" id="destination" placeholder="Destination Point" required>
+
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+
+        <button type="submit">Book via WhatsApp</button>
+    </form>
+</section>
+
+<section id="support" class="container">
+    <h2>Customer Support</h2><br>
+    <p>📞 7448094822</p>
+    <p>📧 purvatourandtravelsnagpur@gmail.com</p>
+    <p>📍 Nagpur & Outstation Services</p>
+</section>
+
+<footer>
+    © 2026 Purva Tour and Travels | Nagpur
+</footer>
+
+<a href="https://wa.me/917448094822" class="whatsapp-btn" target="_blank">
+    Chat on WhatsApp
+</a>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let message = `New Booking Request%0A
+Name: ${name.value}%0A
+Phone: ${phone.value}%0A
+Vehicle: ${car.value}%0A
+Pickup: ${pickup.value}%0A
+Destination: ${destination.value}%0A
+Date: ${date.value}%0A
+Time: ${time.value}`;
+
+    window.open(`https://wa.me/917448094822?text=${message}`, '_blank');
+});
+</script>
+
+</body>
+</html>
